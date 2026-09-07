@@ -1,0 +1,9 @@
+[project]
+name = "ad-campaign-performance"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas-stubs~=3.0.5",
+    "scipy-stubs~=1.18.1",
+]
