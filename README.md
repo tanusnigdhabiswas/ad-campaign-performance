@@ -30,3 +30,30 @@ See `figures/` for the full chart set — platform comparison, industry comparis
 Python (Pandas, SciPy, Seaborn, Matplotlib) · Jupyter Notebook · Tableau Public · `uv` for environment/dependency management
 
 ## Project structure
+ad-campaign-performance/
+├── data/
+│ ├── raw/ # original Kaggle CSV (gitignored — see dataset link above)
+│ └── processed/ # cleaned data + summary tables used by Tableau
+├── notebooks/ # full analysis notebook
+├── figures/ # exported chart images
+├── dashboard/ # Tableau workbook + dashboard README
+├── sql/ # (optional) reconciliation queries
+└── README.md
+
+
+## Run it yourself
+```bash
+git clone https://github.com/YOUR_USERNAME/ad-campaign-performance.git
+cd ad-campaign-performance
+uv venv
+.venv\Scripts\activate        # or source .venv/bin/activate on Mac/Linux
+uv sync
+jupyter notebook notebooks/ad_campaign_analysis.ipynb
+```
+Download the dataset from the Kaggle link above into `data/raw/` first — it's excluded from version control.
+
+## Limitations
+This is an observational comparison, not a randomized experiment. Platform wasn't randomly assigned to campaigns, so the results show platforms **are associated with** different ROAS — not that switching platforms would **cause** the same lift for any specific advertiser.
+
+## Author
+Tanusnigdha Biswas — [LinkedIn](linkedin.com/in/tanusnigdhabiswas) · [Tableau Public](https://public.tableau.com/app/profile/tanusnigdha.biswas)
