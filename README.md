@@ -30,6 +30,7 @@ See `figures/` for the full chart set — platform comparison, industry comparis
 Python (Pandas, SciPy, Seaborn, Matplotlib) · Jupyter Notebook · Tableau Public · `uv` for environment/dependency management
 
 ## Project structure
+```
 ad-campaign-performance/
 ├── data/
 │   ├── raw/            # original Kaggle CSV (gitignored — see dataset link above)
@@ -39,7 +40,7 @@ ad-campaign-performance/
 ├── dashboard/            # Tableau workbook + dashboard README
 ├── sql/                  # (optional) reconciliation queries
 └── README.md
-
+```
 
 ## Run it yourself
 ```bash
