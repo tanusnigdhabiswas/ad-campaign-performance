@@ -1,4 +1,4 @@
-platform,ROAS,n_campaigns
-TikTok Ads,9.5386,450
-Meta Ads,6.915730158730159,630
-Google Ads,4.113027777777778,720
+platform,n_campaigns,mean_ROAS,median_ROAS,total_spend,total_revenue,weighted_ROAS
+TikTok Ads,450,9.54,6.82,2653418.51,20223540.07,7.62
+Meta Ads,630,6.92,4.89,2106061.67,11926045.79,5.66
+Google Ads,720,4.11,3.04,6349268.91,22033744.95,3.47
