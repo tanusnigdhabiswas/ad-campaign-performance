@@ -25,11 +25,12 @@ Built to practise the kind of campaign-performance analysis used in marketing an
 
 ## Key findings
 
-- **Platform matters far more than industry.** TikTok Ads returned **$9.54** per dollar spent, against **$6.92** for Meta Ads and **$4.11** for Google Ads (a 132% spread). Industries ranged only from **6.03 to 6.83** (a 13% spread).
-- **Platform explains [X]% of ROAS variation; industry explains [Y]%.**
-- **The gap is statistically real.** One-way ANOVA: **F = 107.65, p < 0.001**, confirmed by Welch's ANOVA and Kruskal-Wallis.
-- **[Tukey result, e.g. "All three platforms differ significantly from each other."]**
-- **[Robustness result, e.g. "The ranking holds when weighted by spend, in every industry, and after controlling for campaign type and country."]**
+- **Platform matters far more than industry.** TikTok Ads returned **\$9.54** per dollar spent, against **\$6.92** for Meta Ads and **\$4.11** for Google Ads (a 132% spread). Industries ranged only from **6.03 to 6.83** (a 13% spread).
+- **Platform explains 10.7% of ROAS variation; industry explains 0.2%**, and industry's effect is not statistically significant (p = 0.41).
+- **The gap is statistically real.** One-way ANOVA: **F = 107.65, p < 0.001**, confirmed by Welch's ANOVA and Kruskal-Wallis, which don't rely on ANOVA's assumptions.
+- **All three platforms differ from each other** (Tukey HSD): TikTok > Meta > Google.
+- **The ranking holds up** when weighted by spend, in every industry, in every month of 2024, and after controlling for campaign type and country.
+- **Most variation is unexplained.** Platform and industry together explain about 11% of ROAS variation; the rest comes from campaign-level factors not in this dataset.
 
 ## Visuals
 
@@ -77,6 +78,7 @@ Download the dataset from the Kaggle link above into `data/raw/` first. It's exc
 - **Average, not marginal, returns.** Average ROAS doesn't show what the next dollar would earn; returns usually shrink as spend on one platform grows.
 - **Likely synthetic data.** The dataset is unusually clean (exactly 1,800 rows, no missing values, platform shares of exactly 25/35/40%), and its results differ from published industry benchmarks, so the findings apply to this dataset.
 - **Next step:** a controlled experiment, such as a geo-holdout or lift test, before reallocating real budget.
+- **Campaign size.** Google's campaigns are the largest on average, and bigger campaigns tend to earn less per dollar, so part of Google's lower ROAS may reflect campaign size rather than the platform itself.
 
 ## Author
 
